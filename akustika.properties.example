@@ -1,0 +1,6 @@
+# Salin berkas ini menjadi "akustika.properties" (satu folder dengan pom.xml).
+# Bawaan Laragon: user root, kata sandi KOSONG. Ubah bila MySQL Anda memakai kata sandi.
+# Berkas akustika.properties TIDAK ikut ke GitHub.
+db.url=jdbc:mysql://localhost:3306/akustika
+db.user=root
+db.password=
